@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talk to LiBro | LiBro Society</title>
+  <meta name="description" content="Talk to LiBro Society. Ask about LiBro Circles and vouchers, or say what's on your mind.">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LiBro Society">
+  <meta property="og:title" content="Talk to LiBro | LiBro Society">
+  <meta property="og:description" content="Talk to LiBro Society. Ask about LiBro Circles and vouchers, or say what's on your mind.">
+  <meta property="og:image" content="https://libro.gives/hero.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="895">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="talk-page">
+
+  <header class="talk-header">
+    <div class="talk-header-inner">
+      <a href="index.html" class="nav-back" aria-label="Back to Homepage">
+        <span class="arrow" aria-hidden="true">&larr;</span>
+        <span class="nav-back-label">Home</span>
+      </a>
+      <div class="talk-brand">
+        <img src="angel.png" width="512" height="468" alt="LiBro emblem" class="talk-emblem">
+        <div class="talk-titles">
+          <h1>Talk to LiBro</h1>
+          <p class="subtext">Say what's on your mind.</p>
+        </div>
+      </div>
+      <button type="button" class="talk-new-btn" id="new-chat" hidden>New chat</button>
+    </div>
+  </header>
+
+  <main class="talk-main">
+    <div class="chatbox" id="chat-box" role="log" aria-live="polite" aria-label="Conversation with LiBro Society"></div>
+
+    <form class="input-area" id="chat-form" autocomplete="off">
+      <label for="user-input" class="sr-only">Your message</label>
+      <input type="text" id="user-input" placeholder="Type your message..." maxlength="500" enterkeyhint="send" autocomplete="off">
+      <button type="submit" class="send-btn" id="send-btn">Send</button>
+    </form>
+
+    <p class="talk-note">
+      LiBro angels may read this chat and reply here. It stays on this device until you start a new conversation.
+    </p>
+  </main>
+
+  <script src="script.js?v=7" defer></script>
+</body>
+</html>
