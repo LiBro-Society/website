@@ -505,6 +505,16 @@ p {
   line-height: 1.82;
 }
 
+.prose h2 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin: 2.15rem 0 0.65rem;
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
 .prose p {
   margin: 0 0 1.45rem;
 }
